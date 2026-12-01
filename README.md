@@ -122,6 +122,7 @@ A collection of DSA questions to ace the coding interview!
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1510-stone-game-iv) |
@@ -147,6 +148,7 @@ A collection of DSA questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -192,6 +194,7 @@ A collection of DSA questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
@@ -199,6 +202,7 @@ A collection of DSA questions to ace the coding interview!
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Counting
@@ -409,4 +413,20 @@ A collection of DSA questions to ace the coding interview!
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1357-apply-discount-every-n-orders) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
