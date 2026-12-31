@@ -114,6 +114,7 @@ A collection of DSA questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/1791-find-center-of-star-graph) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/JyotiAggarwal2/Data-Structures-and-Algorithms/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
